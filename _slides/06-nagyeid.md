@@ -1,9 +1,9 @@
 ---
 layout: slide
-title: "Welcome to our slide deck!"
+title: "Welcome to my Slide show-NAGy team"
 ---
 
-Caption here
+It is  5AM now USE time! :O
 
 ![dojocat](https://octodex.github.com/images/dojocat.jpg)
 {: .center}
