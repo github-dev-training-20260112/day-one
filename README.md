@@ -1,7 +1,7 @@
 # GitHub for Developers
 
-- Class Date: THIS-DATE
-- Facilitator: @TEACHER-HANDLE
+- Class Date: Dec 1 - 2, 2026
+- Facilitator: @Thanh Nguyen
 
 ## Class Resources
 
